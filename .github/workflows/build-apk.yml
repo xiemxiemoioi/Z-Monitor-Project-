@@ -53,6 +53,7 @@ jobs:
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD || 'zmonitor2026' }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD || 'zmonitor2026' }}
         run: |
+          sed -i '/foojay-resolver-convention/d' settings.gradle.kts
           chmod +x gradlew
           ./gradlew assembleRelease --no-daemon
           cp app/build/outputs/apk/release/app-release.apk Z-Monitor-latest.apk
