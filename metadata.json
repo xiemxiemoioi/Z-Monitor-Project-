@@ -1,0 +1,6 @@
+{
+  "name": "ZMonitor",
+  "description": "Native USB-C PTP field monitor and camera controller for Nikon Z-series mirrorless cameras using OpenGL ES 3.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

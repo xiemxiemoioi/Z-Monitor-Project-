@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="128dp"
+    android:background="@drawable/bg_hud_panel"
+    android:padding="2dp">
+
+    <ImageView
+        android:id="@+id/ivMediaThumb"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/monitor_obsidian"
+        android:contentDescription="@string/cd_media_thumbnail"
+        android:scaleType="centerCrop" />
+
+    <!-- Play Badge for MOV/MP4 Videos -->
+    <ImageView
+        android:id="@+id/ivVideoPlayBadge"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_hud_pill"
+        android:contentDescription="@null"
+        android:padding="7dp"
+        android:src="@drawable/ic_play"
+        android:visibility="gone" />
+
+    <!-- Format Badge (JPG / NEF / MOV / MP4) -->
+    <TextView
+        android:id="@+id/tvMediaBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_media_badge"
+        android:fontFamily="monospace"
+        android:paddingStart="6dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="6dp"
+        android:paddingBottom="2dp"
+        android:text="JPG"
+        android:textColor="@color/nikon_amber"
+        android:textSize="9.5sp"
+        android:textStyle="bold" />
+
+    <!-- Bottom Caption Strip -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#B8090B0E"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingTop="3dp"
+        android:paddingEnd="6dp"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:id="@+id/tvMediaName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="middle"
+            android:fontFamily="monospace"
+            android:maxLines="1"
+            android:text="DSC_0001.JPG"
+            android:textColor="@color/text_primary"
+            android:textSize="9.5sp" />
+
+        <TextView
+            android:id="@+id/tvMediaSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:fontFamily="monospace"
+            android:maxLines="1"
+            android:text="8.2 MB"
+            android:textColor="@color/text_secondary"
+            android:textSize="9sp" />
+    </LinearLayout>
+</FrameLayout>

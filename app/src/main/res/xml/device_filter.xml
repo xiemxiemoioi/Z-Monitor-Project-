@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Android UsbManager parses XML filter attributes strictly in base-10 (decimal).
+        Nikon Vendor ID: 0x04B0 = 1200 (matches Z50 II, Z5 II, Z6/II/III, Z7/II, Z8, Z9, Zf, Zfc, Z30).
+    -->
+    <usb-device vendor-id="1200" />
+
+    <!-- Standard USB Still Imaging / PTP-MTP class (Class 6, Subclass 1, Protocol 1) -->
+    <usb-device
+        class="6"
+        subclass="1"
+        protocol="1" />
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="monitor_obsidian">#FF090B0E</color>
+    <color name="hud_surface">#CC11151C</color>
+    <color name="hud_surface_elevated">#E6161C26</color>
+    <color name="hud_terminal">#DF0B0E14</color>
+    <color name="hud_border">#33FFFFFF</color>
+    <color name="hud_border_amber">#66F5B800</color>
+    <color name="nikon_amber">#FFF5B800</color>
+    <color name="nikon_amber_dark">#FFC99600</color>
+    <color name="nikon_on_amber">#FF0B0E14</color>
+    <color name="status_live_green">#FF22E584</color>
+    <color name="status_connecting_amber">#FFF5B800</color>
+    <color name="status_error_red">#FFFF5252</color>
+    <color name="status_idle_slate">#FF7B8798</color>
+    <color name="text_primary">#FFF3F6FA</color>
+    <color name="text_secondary">#FFA0AEC0</color>
+    <color name="text_muted">#FF6C7A8E</color>
+    <color name="ripple_light">#33FFFFFF</color>
+</resources>
