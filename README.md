@@ -4,9 +4,9 @@
 
 ## Tải file APK (Bản mới nhất)
 
-> **[Tải trực tiếp Z-Monitor-latest.apk](/xiemxiemoioi/Z-Monitor-Project-/releases/download/latest/Z-Monitor-latest.apk)**
+> **[Tải trực tiếp Z-Monitor-latest.apk](https://github.com/xiemxiemoioi/Z-Monitor-Project-/releases/download/latest/Z-Monitor-latest.apk)**
 
-- Xem trang phát hành: [Releases (Bản mới nhất)](/xiemxiemoioi/Z-Monitor-Project-/releases/latest)
+- Xem trang phát hành: [Releases (Bản mới nhất)](https://github.com/xiemxiemoioi/Z-Monitor-Project-/releases/latest)
 
 ## Hướng dẫn cài đặt
 1. Bấm vào link **Tải trực tiếp Z-Monitor-latest.apk** ở trên để tải file cài đặt về điện thoại Android (yêu cầu Android 8.0 trở lên).
