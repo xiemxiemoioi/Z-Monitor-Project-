@@ -3,7 +3,12 @@ name: Build Z-Monitor APK
 on:
   push:
     branches: [ "main" ]
+    paths-ignore:
+      - "README.md"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build-apk:
@@ -50,10 +55,20 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleRelease --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk Z-Monitor-latest.apk
 
-      - name: Lưu file APK để tải về
+      - name: Lưu file APK trong Actions Artifacts
         uses: actions/upload-artifact@v4
         with:
           name: Z-Monitor-APK
-          path: app/build/outputs/apk/release/app-release.apk
+          path: Z-Monitor-latest.apk
           retention-days: 30
+
+      - name: Ghim file APK lên trang Releases (Latest)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Z-Monitor APK (Bản mới nhất)
+          body: File cài đặt APK mới nhất được tự động biên dịch từ nhánh `main`.
+          files: Z-Monitor-latest.apk
+          make_latest: true
